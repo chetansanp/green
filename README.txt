@@ -1,24 +1,27 @@
-# Portfolio Website
+# Chetan Sanpada — Portfolio Website
 
-This is a from-scratch HTML/CSS/JavaScript implementation based on the screenshots you provided.
+A responsive static portfolio built with HTML, CSS and JavaScript.
 
-## Run
+## Files
+- index.html: portfolio content and sections
+- style.css: layout, colors and responsive styles
+- script.js: theme toggle, current year and email form behavior
+- assets/certificates/: certificate images shown in the gallery
+- resume.cv.pdf: resume file
+- file_0000000034ec8211a7c48101c9185e33.jpg: profile photo
+
+## Run locally
 1. Open this folder in VS Code.
-2. Open `index.html`.
-3. Install the VS Code **Live Server** extension if needed.
-4. Right-click `index.html` → **Open with Live Server**.
+2. Open index.html with the Live Server extension, or open the file in a browser.
 
-## Edit your details
-Search in `index.html` for:
-- `Your Name`
-- `Your City`
-- `your@email.com`
-- phone number
-- LinkedIn/GitHub links
-- education
-- experience
-- project details
+## Deploy to GitHub and Vercel
+1. Replace the files in the connected GitHub repository with these updated files.
+2. Keep the assets folder, resume PDF and profile photo in the repository.
+3. Commit and push the changes. Vercel should redeploy automatically if it is connected to the repository.
 
-Replace the `YOUR PHOTO` placeholder with an `<img>` if you want your own picture.
+## Personal links
+- GitHub: https://github.com/chetansanp
+- LinkedIn: https://www.linkedin.com/in/chetan-sanpada
+- Codolio: https://codolio.com/profile/chetan_12
 
-This implementation is intentionally written from scratch rather than copying the site's source code.
+Check the GitHub account/repository links before publishing if your GitHub username has changed.
